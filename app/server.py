@@ -88,7 +88,8 @@ def container_rows() -> list[dict]:
             private = port.get("PrivatePort")
             public = port.get("PublicPort")
             proto = port.get("Type", "tcp")
-            ports.append(f"{public + ' → ' if public else ''}{private}/{proto}")
+            published = f"{public} → " if public else ""
+            ports.append(f"{published}{private}/{proto}")
         rows.append({
             "id": cid,
             "name": name,
