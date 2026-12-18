@@ -1,0 +1,3 @@
+#!/bin/bash
+# Keep user notes available for reinstall; fnOS may remove package data itself.
+exit 0

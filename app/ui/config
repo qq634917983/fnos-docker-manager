@@ -1,0 +1,13 @@
+{
+  ".url": {
+    "fnos.dockermanager.Application": {
+      "title": "Docker 管家",
+      "icon": "images/icon_{0}.png",
+      "type": "url",
+      "protocol": "http",
+      "port": "29879",
+      "url": "/",
+      "allUsers": false
+    }
+  }
+}

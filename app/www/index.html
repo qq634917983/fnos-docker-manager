@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker 管家</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div><div class="eyebrow">飞牛原生应用</div><h1>Docker 管家</h1><p>查看容器状态，记下每个容器的用途。</p></div>
+      <button class="refresh" id="refresh">刷新列表</button>
+    </header>
+    <section class="summary" id="summary"><span>正在读取 Docker 信息…</span></section>
+    <div class="notice" id="notice" hidden></div>
+    <section class="table-wrap">
+      <table>
+        <thead><tr><th>容器</th><th>状态</th><th>镜像</th><th>端口</th><th>备注</th><th>操作</th></tr></thead>
+        <tbody id="rows"><tr><td colspan="6" class="empty">正在加载…</td></tr></tbody>
+      </table>
+    </section>
+    <footer>备注保存在飞牛应用数据目录；Compose 容器优先按项目和服务名关联。</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

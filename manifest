@@ -1,0 +1,10 @@
+appname               = fnos.dockermanager
+version               = 1.0.0
+display_name          = Docker 管家
+desc                  = 飞牛原生 Docker 容器查看与备注管理
+platform              = x86
+source                = thirdparty
+maintainer            = Huan
+distributor            = Huan
+desktop_uidir         = ui
+desktop_applaunchname = fnos.dockermanager.Application
