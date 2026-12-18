@@ -1,0 +1,27 @@
+name: Source release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create source archive and checksum
+        run: |
+          mkdir -p dist
+          git archive --format=tar.gz --prefix=fnos-docker-manager/ HEAD > dist/fnos-docker-manager-source.tar.gz
+          sha256sum dist/fnos-docker-manager-source.tar.gz > dist/SHA256SUMS
+      - name: Publish source archive
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/fnos-docker-manager-source.tar.gz
+            dist/SHA256SUMS
